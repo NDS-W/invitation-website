@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+node_modules/
+
+.env
+.env.*
+
+dist/
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
