@@ -1,0 +1,4 @@
+@media (orientation:landscape) and (max-height:34rem){
+  .hero{padding-bottom:0}
+  .hint:not(:empty){--pw:min(15rem,42vh);bottom:3%;z-index:7}
+}

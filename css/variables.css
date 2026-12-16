@@ -1,0 +1,5 @@
+@font-face{font-family:Script;font-display:swap;src:url(../assets/fonts/great-vibes-cyrillic-400-normal.woff2) format('woff2');unicode-range:U+0400-045F}
+@font-face{font-family:Script;font-display:swap;src:url(../assets/fonts/great-vibes-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Serif;font-display:swap;src:url(../assets/fonts/cormorant-garamond-cyrillic-400-normal.woff2) format('woff2');unicode-range:U+0400-045F}
+@font-face{font-family:Serif;font-display:swap;src:url(../assets/fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+:root{--olive:#59603a;--wine:#6e1016;--cream:#f1e9d6;--gold:#a8884a;--ink:#3b3a27;--grain:url(../assets/images/grain.webp)}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Никита и Ксения — свадебное приглашение</title>
+<meta name="description" content="15 июля 2027 года. Будем рады разделить этот день с вами!">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<main class="hero" id="hero">
+  <div class="stage">
+    <h1><b>Н</b>икита <span>и</span> <b>К</b>сения</h1>
+    <svg class="back" viewBox="0 0 580 800" aria-hidden="true">
+      <defs><clipPath id="c"><path d="M37 270Q86 268 88 205H158C165 92 415 92 422 205H495Q497 268 545 270V773H37Z"/></clipPath>
+      <pattern id="g" width="256" height="256" patternUnits="userSpaceOnUse"><image href="assets/images/grain.webp" width="256" height="256"/></pattern></defs>
+      <g clip-path="url(#c)"><image href="assets/images/bg.webp" x="-20" y="110" width="620" height="620"/></g>
+      <path d="M37 270Q86 268 88 205H158C165 92 415 92 422 205H495Q497 268 545 270V773H37Z" fill="none" stroke="#4b502f" stroke-width="14"/>
+    </svg>
+    <div class="flap"></div>
+    <div class="slot"><button class="note" id="card" type="button" disabled><span><strong>Приглашение</strong><em>на свадьбу</em></span></button></div>
+    <svg class="front" viewBox="0 0 580 800" aria-hidden="true">
+      <g stroke="#2c301a" stroke-opacity=".45" stroke-width="1.5">
+        <path fill="#4a4e2e" d="M30 390L290 565L550 390V778H30Z"/>
+        <path fill="#484c2c" d="M30 778L255 540Q290 515 325 540L550 778Z"/>
+      </g>
+      <path fill="url(#g)" opacity=".8" d="M30 390L290 565L550 390V778H30Z"/>
+    </svg>
+    <img class="stamp" src="assets/images/seal.webp" alt="">
+    <button class="open" id="open" type="button" aria-label="Открыть письмо"></button>
+    <p class="hint" id="hint" aria-live="polite">Нажмите на печать</p>
+  </div>
+</main>
+<section class="sheet" id="sheet" aria-label="Приглашение на свадьбу" inert>
+  <div class="page">
+  <h2 class="letter" tabindex="-1"><img src="assets/images/invite.webp" width="1000" height="1400" alt="Дорогие гости! Скоро состоится важное событие в нашей жизни — наша свадьба. Этот день тяжело представить без вас: рядом с самыми близкими и дорогими людьми радость становится вдвойне ярче. Мы будем очень счастливы разделить её с вами. Приглашаем вас провести этот особенный день вместе с нами. Никита и Ксения"></h2>
+  <div class="date-card">
+    <p class="month">Июль</p>
+    <p class="date-line"><span>Четверг</span><time datetime="2027-07-15">15</time><span>2027</span></p>
+    <div class="calendar" role="img" aria-label="Свадьба в четверг, 15 июля 2027 года, в 14:00"><span>пн</span><span>вт</span><span>ср</span><span>чт</span><span>пт</span><span>сб</span><span>вс</span><span></span><span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span class=day>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
+    <p>Роспись в 14:00</p>
+  </div>
+  <div class="place">
+    <p class="eyebrow">Location</p>
+    <div class="flip" id="flip">
+      <button class="face s-front" id="flip-btn" type="button" aria-expanded="false" aria-controls="flip-back" aria-label="Riviera Wellness Resort. Нажмите, чтобы перевернуть марку и увидеть адрес">
+        <img src="assets/images/stamp.webp" width="1474" height="972" alt="" loading="lazy">
+      </button>
+      <div class="face s-back" id="flip-back" inert>
+        <img src="assets/images/stamp-back.webp" width="1474" height="972" alt="">
+        <div class="info">
+          <p class="name">Ривьера</p>
+          <address>Белгородская область, п. Разумное,<br>ул. Прелестная, 1</address>
+          <div class="maps">
+            <a href="https://yandex.ru/maps/?ll=36.6691932%2C50.5088386&z=16&pt=36.6691932%2C50.5088386%2Cpm2rdm" target="_blank" rel="noopener noreferrer">Яндекс Карты</a>
+            <a href="https://2gis.ru/?m=36.6691932%2C50.5088386%2F16" target="_blank" rel="noopener noreferrer">2ГИС</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="tap" id="tap">Нажмите на марку</p>
+  </div>
+  <button class="btn" id="close" type="button">Вернуться к письму</button>
+</div>
+</section>
+</body>
+</html>
